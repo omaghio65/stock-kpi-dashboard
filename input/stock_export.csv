@@ -1,0 +1,24 @@
+﻿SKU;Product;Category;Location;Qty;Unit Cost;Reorder Point
+SKU-1001;Notebook A5 lined;Stationery;Main Store;24;2,10;10
+sku-1002 ;Ballpoint pen blue (10 pack);Stationery;main store;6;3,49;8
+SKU-1003;Desk lamp LED;Home;MAIN-STORE;3;18,90;4
+SKU-1004;Ceramic mug 300 ml;Home;Main Store;0;4,25;6
+SKU-1005;Scented candle;Home;Main Store; 15 ;€ 5,60;5
+SKU-1006;Gift wrap roll;Gifts;Main Store;9;1,80;
+SKU-1007;Bluetooth speaker mini;Electronics;Main Store;4;24,00;3
+SKU-1001;Notebook A5 lined;Stationery;Warehouse;120;2,10;40
+SKU-1002;Ballpoint pen blue (10 pack);Stationery;warehouse ;35;3,49;20
+SKU-1003;Desk lamp LED;Home;WH;10;18,90;5
+SKU-1004;Ceramic mug 300 ml;Home;Warehouse;12;4,25;24
+SKU-1007;Bluetooth speaker mini;Electronics;Warehouse;2;24,00;6
+SKU-1008;Standing desk;Furniture;Warehouse;3;1.095,00;2
+SKU-1009;Photo frame 13x18;Gifts;Warehouse;-2;3,10;10
+SKU-1005;Scented candle;Home;Warehouse;40;5.60;15
+SKU-1001;Notebook A5 lined;Stationery;Warehouse;120;2,10;40
+SKU-1006;Gift wrap roll;Gifts;Pop-up;25;1,80;10
+SKU-1005;Scented candle;Home;Popup Stand;5;5,60;6
+SKU-1009;Photo frame 13x18;Gifts;Pop up stand;n/a;3,10;4
+SKU-1010;Greeting card set;Gifts;Pop-up Stand;0;2,40;10
+SKU-1004;Ceramic mug 300 ml;Home;POP-UP STAND;8;4,25;5
+
+TOTAL;;;;;;
